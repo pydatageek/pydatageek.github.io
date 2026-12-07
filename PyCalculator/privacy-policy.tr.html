@@ -34,23 +34,26 @@
 <nav class="langs" aria-label="Language"><a href="privacy-policy.html" lang="en" hreflang="en">English</a><a href="privacy-policy.tr.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a></nav>
 <h1>Gizlilik Politikası — PyCalculator</h1>
 <p><strong>Yürürlük tarihi:</strong> 2026-12-07<br><strong>Uygulama:</strong> PyCalculator, paket <code>com.pydata.pycalculator</code><br><strong>Geliştirici:</strong> Py Apps Studio ("biz")<br><strong>İletişim:</strong> <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a></p>
-<p>Bu politika, uygulamanın hangi bilgileri işlediğini, neden işlediğini ve sizin seçeneklerinizi açıklar. Uygulamanın şu anki hâlini (0.1.x sürümü) anlatır. Sonraki bir sürüm internet kullanan bir özellik eklediğinde (canlı döviz kurları, reklam), bu politika o sürüm yayımlanmadan önce güncellenir.</p>
+<p>Bu politika, uygulamanın hangi bilgileri işlediğini, neden işlediğini ve sizin seçeneklerinizi açıklar. Uygulamanın şu anki hâlini (0.3.x sürümü) anlatır. Sonraki bir sürüm internet kullanan yeni bir özellik eklediğinde (reklam), bu politika o sürüm yayımlanmadan önce güncellenir.</p>
 <h2>1. Özet</h2>
 <ul>
 <li>Uygulamada hesap yoktur; adınızı, e-postanızı, kişilerinizi, fotoğraflarınızı ya da konumunuzu istemez.</li>
 <li>Hesaplarınız, hesap geçmişi, bellek değeri ve ayarlarınız cihazınızda kalır. Bir sunucumuz yoktur, bu bilgilerin hiçbiri bize gelmez.</li>
-<li>Uygulama internet üzerinden hiçbir şey göndermez. Reklam göstermez; çökme raporlama ya da kullanım analizi içermez.</li>
+<li>Uygulama interneti yalnızca bir iş için kullanır: döviz çeviricide "Kurları yenile"ye dokunduğunuzda Avrupa Merkez Bankası'nın herkese açık döviz kurlarını (www.ecb.europa.eu) indirir. Bunun dışında hiçbir şey gönderilmez ya da alınmaz.</li>
+<li>Reklam göstermez; çökme raporlama ya da kullanım analizi içermez.</li>
 </ul>
 <h2>2. Yalnızca cihazınızda saklanan veriler</h2>
 <ul>
 <li>Hesap geçmişi (ifadeler ve sonuçlar): uygulamanın özel depolama alanındaki bir veritabanında.</li>
 <li>Bellek değeri (M+ / M−) ve ayarlarınız (tema, dil): Android DataStore ile.</li>
 <li>Yazmakta olduğunuz ifade: uygulama arka plandayken kaybolmasın diye Android tarafından tutulur.</li>
+<li>Çeviricinin son seçimleri (tür, birimler, işaretlediğiniz ya da son kullandığınız para birimleri) ve son indirilen kurlar.</li>
 </ul>
 <p>Bunların hiçbiri bize gönderilmez. Google hesabınızın ayarlarında yedekleme açıksa bellek değeri ve ayarlar Android yedeğine girebilir; hesap geçmişi yedeğe girmez. Uygulamayı kaldırmak ya da verilerini temizlemek bunların tamamını siler. Geçmiş kayıtlarını uygulama içinden tek tek ya da hepsini birden de silebilirsiniz.</p>
 <p>Yardım ve Hakkında ekranında "Tanı kaydını paylaş"a dokunursanız uygulama teknik olaylardan (açılış, bellek uyarıları, çökmeler; yazdıklarınız asla) oluşan düz bir metin dosyası hazırlar ve yalnızca sizin seçtiğiniz uygulamaya verir. Siz bunu yapmadıkça hiçbir şey gönderilmez.</p>
-<h2>3. İzinler</h2>
-<p>0.1.x sürümünde internet erişimi, ağ durumu, reklam kimliği ya da reklam hizmetleri izni yoktur. Uygulama internete hiç bağlanamaz. Listelediği yalnızca iki izin, içindeki bir Android arka plan görevi kitaplığından gelir: "cihazın uyku moduna geçmesini önleme" (WAKE_LOCK) ve "ön plan hizmeti çalıştırma" (FOREGROUND_SERVICE). Bunlar hiçbir veriye erişim sağlamaz ve 0.1.x sürümü bunları kullanmaz. İnternete ihtiyaç duyan sonraki bir sürüm (döviz kurları ya da reklam için), izni ancak bu politikanın güncellenmesiyle birlikte ekler.</p>
+<h2>3. Döviz kurları ve izinler</h2>
+<p>Uygulama bir döviz kuru tablosuyla gelir ve tablonun tarihini gösterir. Güncel tabloyu Avrupa Merkez Bankası'ndan yalnızca siz "Kurları yenile"ye dokunduğunuzda indirir. İstek sizinle ilgili hiçbir bilgi içermez: hesap, kimlik, çerez ya da yazdığınız bir şey yoktur. Her web sitesinde olduğu gibi, ECB sunucusu yanıt verirken cihazınızın IP adresini görür; bunu ECB'nin kendi gizlilik bildirimi düzenler (www.ecb.europa.eu). Uygulama kurları hiçbir zaman kendiliğinden indirmez.</p>
+<p>Bunun için 0.3.x sürümü internet erişimi (INTERNET) izni ister. Ağ durumu, reklam kimliği ya da reklam hizmetleri izni yoktur. İki izin daha, uygulamanın içindeki bir Android arka plan görevi kitaplığından gelir: "cihazın uyku moduna geçmesini önleme" (WAKE_LOCK) ve "ön plan hizmeti çalıştırma" (FOREGROUND_SERVICE). Bunlar hiçbir veriye erişim sağlamaz ve uygulama bunları kullanmaz. İnternete ihtiyaç duyan sonraki bir sürüm (döviz kurları ya da reklam için), izni ancak bu politikanın güncellenmesiyle birlikte ekler.</p>
 <h2>4. Çocuklar</h2>
 <p>Uygulama 13 yaş altındaki çocuklara yönelik değildir ve bilerek onların verisini toplamaz.</p>
 <h2>5. Haklarınız ve iletişim</h2>
