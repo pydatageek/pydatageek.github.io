@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — PyPray</title>
+<meta name="description" content="Privacy policy for the PyPray Android app by Py Apps Studio.">
+<link rel="alternate" hreflang="en" href="https://pydatageek.github.io/PyPray/privacy-policy.html">
+<link rel="alternate" hreflang="tr" href="https://pydatageek.github.io/PyPray/privacy-policy.tr.html">
+<link rel="alternate" hreflang="x-default" href="https://pydatageek.github.io/PyPray/privacy-policy.html">
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#5f6368; --line:#dadce0; --accent:#c62828; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --bg:#16171a; --muted:#9aa0a6; --line:#3c4043; --accent:#ef9a9a; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:2rem 1.25rem 4rem; }
+  h1 { font-size:1.7rem; line-height:1.25; margin:0 0 .5rem; }
+  h2 { font-size:1.2rem; margin:2.2rem 0 .6rem; padding-top:.6rem; border-top:1px solid var(--line); }
+  h3 { font-size:1.05rem; margin:1.4rem 0 .4rem; }
+  .meta { color:var(--muted); margin:0 0 1.5rem; }
+  p.u { color:var(--muted); }
+  a { color:var(--accent); }
+  table { width:100%; border-collapse:collapse; margin:.6rem 0 1rem; font-size:.95rem; }
+  th, td { text-align:left; vertical-align:top; padding:.5rem .6rem; border:1px solid var(--line); }
+  th { background:color-mix(in srgb, var(--line) 35%, transparent); }
+  code { font:.88em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; overflow-wrap:anywhere; }
+  nav.langs { font-size:.9rem; margin:0 0 1.5rem; line-height:2; }
+  nav.langs a { margin-right:.75rem; white-space:nowrap; }
+  footer { margin-top:3rem; color:var(--muted); font-size:.9rem; }
+</style>
+
+</head>
+<body>
+<main>
+<nav class="langs" aria-label="Language"><a href="privacy-policy.html" lang="en" hreflang="en" aria-current="page">English</a><a href="privacy-policy.tr.html" lang="tr" hreflang="tr">Türkçe</a></nav>
+<h1>PyPray privacy policy</h1>
+<p class="meta"><strong>Last updated:</strong> 2026-12-06<br><strong>App:</strong> PyPray, package <code>com.pydata.pypray</code><br><strong>Developer:</strong> Py Apps Studio<br><strong>Contact:</strong> <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a></p>
+<h2>In short</h2>
+<p>PyPray has no account, no analytics, no advertising ID, no crash reporting service and no Firebase. Version 1 shows no ads. Your location is processed on your device. Prayer times are calculated on your device and work offline. The developer receives no data from the app.</p>
+<h2>What stays on your device</h2>
+<p>Settings, saved places, notification preferences, Quran bookmarks and reading progress, dhikr counts and the missed-prayer (kaza) tracker are stored in the app's private storage on your device. Uninstalling the app deletes them.</p>
+<h2>Location</h2>
+<p>If you tap "Use my location", the app asks Android for one approximate (or, if you allow it, precise) fix and uses it only to find the nearest city in the built-in list of places. The location is not tracked in the background, not stored as a track and not sent anywhere. Searching for a city needs no location permission. "Nearby mosques" is a list built into the app (OpenStreetMap data, no internet needed): the nearest mosques are found on your phone from your saved place, and nothing about your position leaves the device. Only when you tap a mosque does the app hand that mosque's coordinates and name to the maps app you choose, so it can guide you; if the list is empty, a "Search in maps app" button hands the coordinates of your saved place and the word "mosque" to that app. The developer is not involved.</p>
+<h2>Network use</h2>
+<p>The app uses the internet for these four purposes only, each with its own host:</p>
+<ol>
+<li><strong>Optional Diyanet sync.</strong> Store (release) builds never contain sign-in data for it, so the sync is off there. In builds that include the feature, and while the setting is on, the app asks the Diyanet Awqat Salah service (<code>awqatsalah.diyanet.gov.tr</code>, or a proxy address set at build time) for prayer times. The requests contain the app's own service login (not yours), and the Diyanet identifiers of the country, province and city that match your saved place. They contain no name, account, device ID, advertising ID or coordinates. Like every web server, the service can see your IP address. Without the sync, times are calculated locally.</li>
+<li><strong>Yearly prayer-time tables.</strong> Once a year (from 1 December, and when a table is missing) the app downloads the next yearly table of Diyanet's public site (<code>namazvakitleri.diyanet.gov.tr</code>) for the Diyanet districts of your saved places in Türkiye. The request contains only the Diyanet district number in the address; no name, account, device ID, advertising ID or coordinates. Like every web server, the site can see your IP address. The tables for 2026 are already inside the app; without the download times are calculated locally.</li>
+<li><strong>Quran recitation.</strong> When you play or download recitation, the audio files are fetched from <code>everyayah.com</code> and, only if that fails, from its mirror <code>mirrors.quranicaudio.com</code> (same files). Either server can see your IP address and which files you request. Downloads are stored in the app's private storage and can be deleted in the app. "Wi-Fi only" downloads are on by default.</li>
+<li><strong>Friday sermons.</strong> When you open the Friday sermons (and, once a week in the background, on Thursday afternoon and Friday morning Turkish time), the app fetches the sermon list, the sermon PDF and, only when you tap play, the Turkish audio from <code>dinhizmetleri.diyanet.gov.tr</code> (Diyanet's Directorate of Religious Services). The server can see your IP address and the files you open; nothing else is sent. The sermons are kept in the app's private storage (the newest 20 per language) and are not part of any backup. The optional notification for a new sermon is off by default.</li>
+</ol>
+<p>Nothing else contacts a server: no analytics, no advertising, no update checks of our own. Links you tap (for example license pages or the Play Store page) open in your browser or the Play Store app, under those services' own policies.</p>
+<h2>Purchase (PyPray Pro)</h2>
+<p>PyPray Pro is an optional one-time purchase (extra colour themes and two extra widgets). The purchase is handled entirely by Google Play under Google's own terms and privacy policy. PyPray receives only the answer "owned or not" from the Google Play Billing Library and keeps it on your device as a hint, so that Pro keeps working offline; Google Play remains the source of truth. There is no PyPray account, the app sees no payment details, there is no analytics and the developer runs no server for this. The hint is not part of Android Auto Backup. All core features stay free.</p>
+<h2>Backups</h2>
+<ul>
+<li><strong>Android Auto Backup.</strong> If you have Google backup turned on, Android may copy the app's data files (settings, places, notification preferences, Quran progress, dhikr and kaza data) to your own Google account backup. Caches and downloaded audio are excluded.</li>
+<li><strong>Export and import.</strong> Only when you tap Export, the app writes one JSON file to a location you choose through the Android file picker; Import reads a file you choose. The app does not upload it.</li>
+</ul>
+<h2>Permissions</h2>
+<p>Internet and network state (the optional sync and Quran audio; "Wi-Fi only" check), approximate and precise location (optional, one-time), notifications, "Alarms &amp; reminders", start at boot, foreground services of type media playback (azan, recitation, sermon audio) and data sync (Quran downloads you start), wake lock (to play the azan on time), a full-screen notification as fallback on a locked phone, the battery-optimisation "Allow" dialog, vibration, Do Not Disturb access (optional, for prayer mode) and the Google Play purchase permission (for the optional Pro purchase). There is no camera, microphone, contacts, phone, SMS, storage or advertising ID permission.</p>
+<h2>Ads</h2>
+<p>There are no ads in version 1 and the release contains no advertising software. If ads are ever added, this policy will be updated first, the app will ask for your consent where the law requires it, and ads will never appear on the times, qibla or Quran screens.</p>
+<h2>Children</h2>
+<p>The app is not directed at children and collects no personal data from anyone.</p>
+<h2>Your rights and deleting data</h2>
+<p>The developer holds none of your data, so there is nothing to request or delete on a server. To remove local data, clear the app's storage or uninstall it. To delete a Google backup, use your Google account backup settings.</p>
+<h2>Changes and contact</h2>
+<p>Changes to this policy are published with the app update that needs them. Questions: <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a></p>
+<footer>Other languages fall back to English. Py Apps Studio · <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a> · <a href="../">Home</a></footer>
+</main>
+</body>
+</html>
