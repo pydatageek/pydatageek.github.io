@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — PySky</title>
+<meta name="description" content="Privacy policy for the PySky Android app by Py Apps Studio.">
+<link rel="alternate" hreflang="en" href="https://pydatageek.github.io/PySky/privacy-policy.html">
+<link rel="alternate" hreflang="tr" href="https://pydatageek.github.io/PySky/privacy-policy.tr.html">
+<link rel="alternate" hreflang="x-default" href="https://pydatageek.github.io/PySky/privacy-policy.html">
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#5f6368; --line:#dadce0; --accent:#c62828; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --bg:#16171a; --muted:#9aa0a6; --line:#3c4043; --accent:#ef9a9a; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:2rem 1.25rem 4rem; }
+  h1 { font-size:1.7rem; line-height:1.25; margin:0 0 .5rem; }
+  h2 { font-size:1.2rem; margin:2.2rem 0 .6rem; padding-top:.6rem; border-top:1px solid var(--line); }
+  h3 { font-size:1.05rem; margin:1.4rem 0 .4rem; }
+  .meta { color:var(--muted); margin:0 0 1.5rem; }
+  p.u { color:var(--muted); }
+  a { color:var(--accent); }
+  table { width:100%; border-collapse:collapse; margin:.6rem 0 1rem; font-size:.95rem; }
+  th, td { text-align:left; vertical-align:top; padding:.5rem .6rem; border:1px solid var(--line); }
+  th { background:color-mix(in srgb, var(--line) 35%, transparent); }
+  code { font:.88em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; overflow-wrap:anywhere; }
+  nav.langs { font-size:.9rem; margin:0 0 1.5rem; line-height:2; }
+  nav.langs a { margin-right:.75rem; white-space:nowrap; }
+  footer { margin-top:3rem; color:var(--muted); font-size:.9rem; }
+</style>
+
+</head>
+<body>
+<main>
+<nav class="langs" aria-label="Language"><a href="privacy-policy.html" lang="en" hreflang="en" aria-current="page">English</a><a href="privacy-policy.tr.html" lang="tr" hreflang="tr">Türkçe</a></nav>
+<h1>Privacy Policy — PySky</h1>
+<p><strong>Effective date:</strong> 2026-12-07<br><strong>App:</strong> PySky (offline sky-watching guide), package <code>com.pydata.pysky</code><br><strong>Developer:</strong> Py Apps Studio ("we", "us")<br><strong>Contact:</strong> <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a></p>
+<p>This policy explains what information the app handles, why, and the choices you have.</p>
+<h2>1. Summary</h2>
+<ul>
+<li>The app has no accounts and does not ask for your name, email or contacts.</li>
+<li>It contains no ads, no analytics and no crash reporting. We operate no server and receive nothing from the app.</li>
+<li>Every astronomical calculation (Sun, Moon, planets, stars, eclipses, meteor showers) runs on your device.</li>
+<li>The only network use is the optional cloud forecast (section 4). It is off until you turn it on.</li>
+</ul>
+<h2>2. Data stored only on your device</h2>
+<ul>
+<li><strong>Settings:</strong> your observing place (rounded, see section 3), red night mode, whether the sky map follows the phone's sensors, the sky darkness (Bortle) class you chose, whether the cloud forecast is on, and the app language.</li>
+<li><strong>Observing journal:</strong> for each entry the date and time, the target, seeing and transparency ratings, your note and the place of that night (your saved, rounded place).</li>
+</ul>
+<p>The data is stored in the app's private storage (Android DataStore and a local database). It is never sent to us. Uninstalling the app or clearing its storage deletes it.</p>
+<h2>3. Location (approximate, optional)</h2>
+<ul>
+<li>You can type your place by hand; that needs no permission.</li>
+<li>The app asks for the <strong>approximate location</strong> permission (<code>ACCESS_COARSE_LOCATION</code>) only when you tap "Use my approximate location". It never asks for precise location and never uses location in the background.</li>
+<li>The position is read once, at that moment, and rounded to 0.01° (about 1 km) before it is saved. The exact position is never stored.</li>
+<li>If you refuse the permission, you can still type your place.</li>
+</ul>
+<h2>4. Internet: optional cloud forecast</h2>
+<ul>
+<li>The app has the internet permission (<code>INTERNET</code>) for one feature only: the cloud forecast, <strong>off by default</strong>. Turn it on or off in Settings.</li>
+<li>When it is on and you open Tonight, the app requests an hourly cloud cover forecast from <strong>Open-Meteo</strong> (<code>https://api.open-meteo.com</code>, HTTPS only). The request contains only your place <strong>rounded to 0.1° (about 10 km)</strong>. It carries no name, account, advertising ID or device identifier.</li>
+<li>Like any website, Open-Meteo sees the IP address of the request; see Open-Meteo's own terms and privacy policy.</li>
+<li>The answer is kept in memory for up to 3 hours and is not saved to storage. There is no background or periodic network work.</li>
+</ul>
+<h2>5. Sensors</h2>
+<p>When the sky map is on screen and "Follow phone movement on the sky map" is on, the app reads the rotation sensor (or the accelerometer and compass) to point the map where you hold the phone. The readings are used at once and never stored or sent; the sensors are released when the map leaves the screen.</p>
+<h2>6. Camera, photos, microphone</h2>
+<p>The app does not use the camera or microphone and does not read your photos or files.</p>
+<h2>7. Backup and device transfer</h2>
+<ul>
+<li><strong>Nothing goes to cloud backup</strong> (Google backup): settings and the journal are excluded.</li>
+<li><strong>Device-to-device transfer</strong> (when you set up a new phone from the old one) carries only the journal. Settings are not carried.</li>
+<li>On Android 11 and older, the app takes part in no backup at all.</li>
+</ul>
+<h2>8. Sharing and export</h2>
+<ul>
+<li><strong>Share this night:</strong> the planner's lines are handed as plain text to the app you choose; your place is not included.</li>
+<li><strong>Journal export (CSV):</strong> the file is written only where you pick in Android's file dialog. The place is included only if you tick it each time, and then rounded to 0.1° (about 10 km).</li>
+<li><strong>Links:</strong> this policy opens in your web browser; that site's own terms then apply.</li>
+</ul>
+<h2>9. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect their data.</p>
+<h2>10. Your rights and contact</h2>
+<p>Since we hold no personal data about you, there is nothing to access or delete on our side. Questions: <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a>.</p>
+<h2>11. Changes</h2>
+<p>We will publish changes here and update the effective date.</p>
+<footer>Other languages fall back to English. Py Apps Studio · <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a> · <a href="../">Home</a></footer>
+</main>
+</body>
+</html>
