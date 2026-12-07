@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — PySpear</title>
+<meta name="description" content="Privacy policy for the PySpear Android app by Py Apps Studio.">
+<link rel="alternate" hreflang="en" href="https://pydatageek.github.io/PySpear/privacy-policy.html">
+<link rel="alternate" hreflang="tr" href="https://pydatageek.github.io/PySpear/privacy-policy.tr.html">
+<link rel="alternate" hreflang="x-default" href="https://pydatageek.github.io/PySpear/privacy-policy.html">
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#5f6368; --line:#dadce0; --accent:#c62828; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --bg:#16171a; --muted:#9aa0a6; --line:#3c4043; --accent:#ef9a9a; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:2rem 1.25rem 4rem; }
+  h1 { font-size:1.7rem; line-height:1.25; margin:0 0 .5rem; }
+  h2 { font-size:1.2rem; margin:2.2rem 0 .6rem; padding-top:.6rem; border-top:1px solid var(--line); }
+  h3 { font-size:1.05rem; margin:1.4rem 0 .4rem; }
+  .meta { color:var(--muted); margin:0 0 1.5rem; }
+  p.u { color:var(--muted); }
+  a { color:var(--accent); }
+  table { width:100%; border-collapse:collapse; margin:.6rem 0 1rem; font-size:.95rem; }
+  th, td { text-align:left; vertical-align:top; padding:.5rem .6rem; border:1px solid var(--line); }
+  th { background:color-mix(in srgb, var(--line) 35%, transparent); }
+  code { font:.88em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; overflow-wrap:anywhere; }
+  nav.langs { font-size:.9rem; margin:0 0 1.5rem; line-height:2; }
+  nav.langs a { margin-right:.75rem; white-space:nowrap; }
+  footer { margin-top:3rem; color:var(--muted); font-size:.9rem; }
+</style>
+
+</head>
+<body>
+<main>
+<nav class="langs" aria-label="Language"><a href="privacy-policy.html" lang="en" hreflang="en" aria-current="page">English</a><a href="privacy-policy.tr.html" lang="tr" hreflang="tr">Türkçe</a></nav>
+<h1>Privacy Policy — PySpear</h1>
+<p><strong>Effective date:</strong> 2026-12-07<br><strong>App:</strong> PySpear, package <code>com.pydata.pyspear</code><br><strong>Developer:</strong> Py Apps Studio ("we", "us")<br><strong>Contact:</strong> <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a></p>
+<p>This policy explains what information the app handles, why, and the choices you have.</p>
+<h2>1. Summary</h2>
+<ul>
+<li>The app has no accounts and does not ask for your name, email, contacts, photos or precise location.</li>
+<li>It contains no ads, no analytics and no crash-reporting service.</li>
+<li>Your catch log and settings stay on your device. We operate no server and receive none of it.</li>
+<li>The internet is used for one thing only: the sea surface temperature, when you tap the button for it. No position is sent.</li>
+<li>PySpear is not a dive computer and not a safety device. It does not monitor your dive, your breath-hold or your buddy, and it cannot call for help.</li>
+</ul>
+<h2>2. Data stored only on your device</h2>
+<ul>
+<li><strong>Catch log:</strong> date, species, length, weight, depth, whether the fish was released, your note and, only if you ask for it, an approximate place (see section 3).</li>
+<li><strong>Settings:</strong> whether you have read the first-start safety notice, the pre-dive checklist items you ticked today, and, if you set one, the approximate place used for today's sunrise and sunset.</li>
+<li><strong>An unsaved catch entry</strong> is kept briefly by Android so it survives the app being closed in the background.</li>
+</ul>
+<p>The catch log is stored in a database inside the app, the settings with Android DataStore. Uninstalling the app or clearing its storage deletes them.</p>
+<h2>3. Approximate location (optional)</h2>
+<p>The app asks for <strong>approximate (coarse) location</strong> only when you tap "Use my location" for sunrise and sunset, or "Add approximate place" in a catch entry; never at start. It reads one current position from Android and stores only a rounded value:</p>
+<ul>
+<li>a catch place is rounded to a grid of 0.01° (about 1 km);</li>
+<li>the sunrise and sunset place is rounded to 0.1° (about 10 km).</li>
+</ul>
+<p>It never asks for precise or background location and never tracks you. You can refuse the permission and choose a town from the list instead; the log works without a place.</p>
+<h2>4. Internet: sea surface temperature</h2>
+<p>When you tap "Check … temperature" on the Pre-dive tab, the app requests the latest daily value of NOAA's OISST v2.1 dataset over HTTPS from <code>coastwatch.pfeg.noaa.gov</code> (NOAA ERDDAP). The app picks the nearest of four seas (Black Sea, Marmara, Aegean, Mediterranean) on the device; the request then asks for one fixed open-sea grid point of that sea, chosen in the app, so it contains <strong>no position of yours</strong>, no identifiers and nothing from your log. As with any internet request, the server sees your IP address. The value is kept in memory for 6 hours and then dropped. There is no background network use.</p>
+<p>Source links, the official texts and this policy open in your browser, and banned-area points open in your maps app; those apps load them themselves.</p>
+<h2>5. Sharing and export (only when you choose)</h2>
+<ul>
+<li><strong>Share a catch:</strong> builds a text you see first and hands it to the app you pick in Android's share sheet. The note and the place are left out unless you switch them on, and the place is rounded again to 0.1° (about 10 km). The place of a protected species, or of a species the app does not know, is never offered for sharing.</li>
+<li><strong>Export:</strong> writes your log as CSV or GeoJSON to a file you choose.</li>
+</ul>
+<p>The app itself sends nothing in either case.</p>
+<h2>6. Backup</h2>
+<ul>
+<li><strong>Cloud backup:</strong> nothing from the app goes into Google cloud backup.</li>
+<li><strong>Device-to-device transfer</strong> (moving to a new phone by cable or direct connection, Android 12 and later): only the catch log is copied, so you keep your catches; settings are not moved. On Android 11 and older nothing is copied.</li>
+</ul>
+<h2>7. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect their data.</p>
+<h2>8. Your rights and contact</h2>
+<p>Since we hold no personal data about you, there is nothing to access or delete on our side; your data is on your device and you can delete it there. Questions: <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a>.</p>
+<h2>9. Changes</h2>
+<p>We will publish changes here and update the effective date.</p>
+<footer>Other languages fall back to English. Py Apps Studio · <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a> · <a href="../">Home</a></footer>
+</main>
+</body>
+</html>
