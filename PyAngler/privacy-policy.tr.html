@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — PyAngler</title>
+<meta name="description" content="Py Apps Studio tarafından geliştirilen PyAngler Android uygulamasının gizlilik politikası.">
+<link rel="alternate" hreflang="en" href="https://pydatageek.github.io/PyAngler/privacy-policy.html">
+<link rel="alternate" hreflang="tr" href="https://pydatageek.github.io/PyAngler/privacy-policy.tr.html">
+<link rel="alternate" hreflang="x-default" href="https://pydatageek.github.io/PyAngler/privacy-policy.html">
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#5f6368; --line:#dadce0; --accent:#c62828; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --bg:#16171a; --muted:#9aa0a6; --line:#3c4043; --accent:#ef9a9a; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:2rem 1.25rem 4rem; }
+  h1 { font-size:1.7rem; line-height:1.25; margin:0 0 .5rem; }
+  h2 { font-size:1.2rem; margin:2.2rem 0 .6rem; padding-top:.6rem; border-top:1px solid var(--line); }
+  h3 { font-size:1.05rem; margin:1.4rem 0 .4rem; }
+  .meta { color:var(--muted); margin:0 0 1.5rem; }
+  p.u { color:var(--muted); }
+  a { color:var(--accent); }
+  table { width:100%; border-collapse:collapse; margin:.6rem 0 1rem; font-size:.95rem; }
+  th, td { text-align:left; vertical-align:top; padding:.5rem .6rem; border:1px solid var(--line); }
+  th { background:color-mix(in srgb, var(--line) 35%, transparent); }
+  code { font:.88em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; overflow-wrap:anywhere; }
+  nav.langs { font-size:.9rem; margin:0 0 1.5rem; line-height:2; }
+  nav.langs a { margin-right:.75rem; white-space:nowrap; }
+  footer { margin-top:3rem; color:var(--muted); font-size:.9rem; }
+</style>
+
+</head>
+<body>
+<main>
+<nav class="langs" aria-label="Language"><a href="privacy-policy.html" lang="en" hreflang="en">English</a><a href="privacy-policy.tr.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a></nav>
+<h1>Gizlilik Politikası — PyAngler</h1>
+<p><strong>Yürürlük tarihi:</strong> 7 Aralık 2026<br><strong>Uygulama:</strong> PyAngler, paket <code>com.pydata.pyangler</code><br><strong>Geliştirici:</strong> Py Apps Studio ("biz")<br><strong>İletişim:</strong> <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a></p>
+<p>Bu politika, uygulamanın hangi bilgileri neden işlediğini ve seçeneklerinizi açıklar.</p>
+<h2>1. Özet</h2>
+<ul>
+<li>Uygulamada hesap yoktur. Adınızı, e-postanızı, kişilerinizi ya da hassas konumunuzu istemez.</li>
+<li>Reklam, analitik ya da çökme raporlama hizmeti içermez.</li>
+<li>Günlüğünüz ve ayarlarınız cihazınızda kalır. Bir sunucumuz yoktur ve bunların hiçbiri bize gelmez.</li>
+<li>İnternet yalnız bir iş için kullanılır: dokunduğunuz denizin yüzey sıcaklığı. Konum gönderilmez.</li>
+</ul>
+<h2>2. Yalnız cihazınızda saklanan veriler</h2>
+<ul>
+<li><strong>Av günlüğü:</strong> tarih, tür, su (deniz/içsu), yöntem, boy, ağırlık, derinlik, tutuldu ya da bırakıldı bilgisi, notunuz ve yalnız siz isterseniz yaklaşık yer.</li>
+<li><strong>Ayarlar:</strong> ilk açılış uyarısını okuyup okumadığınız ve iliniz (içsu yasak dönemleri için).</li>
+<li><strong>Kaydedilmemiş bir günlük girdisi</strong>, uygulama arka planda kapanırsa kaybolmasın diye Android tarafından kısa süre tutulur.</li>
+</ul>
+<p>Günlük uygulamanın içindeki bir veritabanında, ayarlar Android DataStore ile saklanır. Uygulamayı kaldırmak ya da verilerini temizlemek bunları siler.</p>
+<h2>3. Yaklaşık konum (isteğe bağlı)</h2>
+<p>Uygulama <strong>yaklaşık (kaba) konum</strong> iznini yalnız bir günlük girdisinde "Yaklaşık yerimi ekle"ye dokunduğunuzda ister. Android'den bir kez güncel konumu alır, 0,01°'lik (yaklaşık 1 km) ızgaraya yuvarlar ve yalnız yuvarlanmış değeri saklar. Hassas ya da arka plan konumu hiç istemez, sizi izlemez. İzni reddedebilirsiniz; günlük konumsuz da çalışır.</p>
+<h2>4. İnternet: deniz yüzey sıcaklığı</h2>
+<p>Günlük sekmesinde bir denize (Karadeniz, Marmara, Ege, Akdeniz) dokunduğunuzda uygulama, NOAA'nın OISST veri setinin son günlük değerini HTTPS ile <code>coastwatch.pfeg.noaa.gov</code> (NOAA ERDDAP) adresinden ister. İstek, her deniz için uygulamada sabit seçilmiş tek bir açık deniz noktasını sorar; bu yüzden <strong>sizin konumunuzu içermez</strong>, kimlik bilgisi ya da günlüğünüzden bir şey taşımaz. Her internet isteğinde olduğu gibi sunucu IP adresinizi görür. Değer 6 saat bellekte tutulur, sonra silinir. Arka planda ağ kullanımı yoktur. Gizlilik politikası sayfası ve kaynak bağlantıları tarayıcınızda açılır; onları tarayıcı yükler.</p>
+<h2>5. Paylaşma ve dışa aktarma (yalnız siz seçince)</h2>
+<ul>
+<li><strong>Bir kaydı paylaşma:</strong> önce gördüğünüz bir metin oluşturur ve Android paylaşım ekranında seçtiğiniz uygulamaya verir. Yer yeniden 0,1°'ye (yaklaşık 10 km) yuvarlanır; yer ve not siz açmadıkça eklenmez.</li>
+<li><strong>Dışa aktarma:</strong> günlüğünüzü seçtiğiniz bir dosyaya CSV ya da GeoJSON olarak yazar.</li>
+</ul>
+<p>İki durumda da uygulamanın kendisi hiçbir şey göndermez.</p>
+<h2>6. Yedekleme</h2>
+<ul>
+<li><strong>Bulut yedeği:</strong> uygulamadan hiçbir şey Google bulut yedeğine girmez.</li>
+<li><strong>Cihazdan cihaza aktarım</strong> (yeni telefona kabloyla ya da doğrudan bağlantıyla geçiş): yalnız günlük kopyalanır, böylece avlarınız sizde kalır; ayarlar taşınmaz.</li>
+</ul>
+<h2>7. Fotoğraflar</h2>
+<p>Yayımlanan sürümlerde fotoğraf özelliği yoktur ve uygulama fotoğraflarınızı okumaz.</p>
+<h2>8. Çocuklar</h2>
+<p>Uygulama 13 yaşından küçük çocuklara yönelik değildir ve bilerek onların verisini toplamaz.</p>
+<h2>9. Haklarınız ve iletişim</h2>
+<p>Hakkınızda kişisel veri tutmadığımız için bizim tarafımızda erişilecek ya da silinecek bir şey yoktur; verileriniz cihazınızdadır ve oradan silebilirsiniz. Sorular: <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a>.</p>
+<h2>10. Değişiklikler</h2>
+<p>Değişiklikleri burada yayımlar, yürürlük tarihini güncelleriz.</p>
+<footer>Diğer diller için İngilizce sürüm geçerlidir. Py Apps Studio · <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a> · <a href="../">Ana sayfa</a></footer>
+</main>
+</body>
+</html>

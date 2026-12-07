@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — PyAngler</title>
+<meta name="description" content="Privacy policy for the PyAngler Android app by Py Apps Studio.">
+<link rel="alternate" hreflang="en" href="https://pydatageek.github.io/PyAngler/privacy-policy.html">
+<link rel="alternate" hreflang="tr" href="https://pydatageek.github.io/PyAngler/privacy-policy.tr.html">
+<link rel="alternate" hreflang="x-default" href="https://pydatageek.github.io/PyAngler/privacy-policy.html">
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#5f6368; --line:#dadce0; --accent:#c62828; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --bg:#16171a; --muted:#9aa0a6; --line:#3c4043; --accent:#ef9a9a; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:2rem 1.25rem 4rem; }
+  h1 { font-size:1.7rem; line-height:1.25; margin:0 0 .5rem; }
+  h2 { font-size:1.2rem; margin:2.2rem 0 .6rem; padding-top:.6rem; border-top:1px solid var(--line); }
+  h3 { font-size:1.05rem; margin:1.4rem 0 .4rem; }
+  .meta { color:var(--muted); margin:0 0 1.5rem; }
+  p.u { color:var(--muted); }
+  a { color:var(--accent); }
+  table { width:100%; border-collapse:collapse; margin:.6rem 0 1rem; font-size:.95rem; }
+  th, td { text-align:left; vertical-align:top; padding:.5rem .6rem; border:1px solid var(--line); }
+  th { background:color-mix(in srgb, var(--line) 35%, transparent); }
+  code { font:.88em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; overflow-wrap:anywhere; }
+  nav.langs { font-size:.9rem; margin:0 0 1.5rem; line-height:2; }
+  nav.langs a { margin-right:.75rem; white-space:nowrap; }
+  footer { margin-top:3rem; color:var(--muted); font-size:.9rem; }
+</style>
+
+</head>
+<body>
+<main>
+<nav class="langs" aria-label="Language"><a href="privacy-policy.html" lang="en" hreflang="en" aria-current="page">English</a><a href="privacy-policy.tr.html" lang="tr" hreflang="tr">Türkçe</a></nav>
+<h1>Privacy Policy — PyAngler</h1>
+<p><strong>Effective date:</strong> 2026-12-07<br><strong>App:</strong> PyAngler, package <code>com.pydata.pyangler</code><br><strong>Developer:</strong> Py Apps Studio ("we", "us")<br><strong>Contact:</strong> <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a></p>
+<p>This policy explains what information the app handles, why, and the choices you have.</p>
+<h2>1. Summary</h2>
+<ul>
+<li>The app has no accounts and does not ask for your name, email, contacts or precise location.</li>
+<li>It contains no ads, no analytics and no crash-reporting service.</li>
+<li>Your journal and settings stay on your device. We operate no server and receive none of it.</li>
+<li>The internet is used for one thing only: the sea surface temperature of a sea you tap. No position is sent.</li>
+</ul>
+<h2>2. Data stored only on your device</h2>
+<ul>
+<li><strong>Catch journal:</strong> date, species, waters, method, length, weight, depth, kept or released, your note and, only if you ask for it, an approximate place.</li>
+<li><strong>Settings:</strong> whether you have read the first-start notice, and your province (used for inland closed seasons).</li>
+<li><strong>An unsaved journal entry</strong> is kept briefly by Android so it survives the app being closed in the background.</li>
+</ul>
+<p>The journal is stored in a database inside the app, the settings with Android DataStore. Uninstalling the app or clearing its storage deletes them.</p>
+<h2>3. Approximate location (optional)</h2>
+<p>The app asks for <strong>approximate (coarse) location</strong> only when you tap "Add my approximate place" in a journal entry. It reads one current position from Android, rounds it to a grid of 0.01° (about 1 km) and stores only the rounded value. It never asks for precise or background location and never tracks you. You can refuse the permission; the journal works without it.</p>
+<h2>4. Internet: sea surface temperature</h2>
+<p>When you tap a sea (Black Sea, Marmara, Aegean, Mediterranean) on the Journal tab, the app requests the latest daily value of NOAA's OISST dataset over HTTPS from <code>coastwatch.pfeg.noaa.gov</code> (NOAA ERDDAP). The request asks for one fixed open-sea grid point per sea, chosen in the app, so it contains <strong>no position of yours</strong>, no identifiers and nothing from your journal. As with any internet request, the server sees your IP address. The value is kept in memory for 6 hours and then dropped. There is no background network use. The privacy policy page and source links open in your browser, which loads them itself.</p>
+<h2>5. Sharing and export (only when you choose)</h2>
+<ul>
+<li><strong>Share an entry:</strong> builds a text you see first and hands it to the app you pick in Android's share sheet. The place is rounded again to 0.1° (about 10 km) and the note is left out unless you switch them on.</li>
+<li><strong>Export:</strong> writes your journal as CSV or GeoJSON to a file you choose.</li>
+</ul>
+<p>The app itself sends nothing in either case.</p>
+<h2>6. Backup</h2>
+<ul>
+<li><strong>Cloud backup:</strong> nothing from the app goes into Google cloud backup.</li>
+<li><strong>Device-to-device transfer</strong> (moving to a new phone by cable or direct connection): only the journal is copied, so you keep your catches; settings are not moved.</li>
+</ul>
+<h2>7. Photos</h2>
+<p>Release versions have no photo feature and do not read your photos.</p>
+<h2>8. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect their data.</p>
+<h2>9. Your rights and contact</h2>
+<p>Since we hold no personal data about you, there is nothing to access or delete on our side; your data is on your device and you can delete it there. Questions: <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a>.</p>
+<h2>10. Changes</h2>
+<p>We will publish changes here and update the effective date.</p>
+<footer>Other languages fall back to English. Py Apps Studio · <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a> · <a href="../">Home</a></footer>
+</main>
+</body>
+</html>
