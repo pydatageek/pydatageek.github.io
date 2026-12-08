@@ -34,13 +34,13 @@
 <nav class="langs" aria-label="Language"><a href="privacy-policy.html" lang="en" hreflang="en">English</a><a href="privacy-policy.tr.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a></nav>
 <h1>Gizlilik Politikası — PyCalculator</h1>
 <p><strong>Yürürlük tarihi:</strong> 2026-12-08<br><strong>Uygulama:</strong> PyCalculator, paket <code>com.pydata.pycalculator</code><br><strong>Geliştirici:</strong> Py Apps Studio ("biz")<br><strong>İletişim:</strong> <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a></p>
-<p>Bu politika, uygulamanın hangi bilgileri işlediğini, neden işlediğini ve sizin seçeneklerinizi açıklar. Uygulamanın şu anki hâlini (0.3.x sürümü) anlatır. Sonraki bir sürüm internet kullanan yeni bir özellik eklediğinde (reklam), bu politika o sürüm yayımlanmadan önce güncellenir.</p>
+<p>Bu politika, uygulamanın hangi bilgileri işlediğini, neden işlediğini ve sizin seçeneklerinizi açıklar. Uygulamanın şu anki hâlini (0.5.x sürümü) anlatır. Sonraki bir sürüm internet kullanan yeni bir özellik eklediğinde bu politika o sürüm yayımlanmadan önce güncellenir.</p>
 <h2>1. Özet</h2>
 <ul>
 <li>Uygulamada hesap yoktur; adınızı, e-postanızı, kişilerinizi, fotoğraflarınızı ya da konumunuzu istemez.</li>
 <li>Hesaplarınız, hesap geçmişi, bellek değeri ve ayarlarınız cihazınızda kalır. Bir sunucumuz yoktur, bu bilgilerin hiçbiri bize gelmez.</li>
-<li>Uygulama interneti yalnızca bir iş için kullanır: döviz çeviricide "Kurları yenile"ye dokunduğunuzda Avrupa Merkez Bankası'nın herkese açık döviz kurlarını (www.ecb.europa.eu) indirir. Bunun dışında hiçbir şey gönderilmez ya da alınmaz.</li>
-<li>Reklam göstermez; çökme raporlama ya da kullanım analizi içermez.</li>
+<li>Uygulama interneti iki iş için kullanır: döviz çeviricide "Kurları yenile"ye dokunduğunuzda Avrupa Merkez Bankası'nın herkese açık döviz kurlarını (www.ecb.europa.eu) indirir; uygulamanın içindeki bir Google hizmeti, Google AdMob, Finans ve Dönüştürücü sekmelerinin altında bir banner reklam gösterir (hesap makinesinin altında asla) ve bunun için bazı veriler toplar (bölüm 4). AEA, Birleşik Krallık ve İsviçre'de önce izniniz sorulur.</li>
+<li>Çökme raporlama ya da kullanım analizi içermez.</li>
 </ul>
 <h2>2. Yalnızca cihazınızda saklanan veriler</h2>
 <ul>
@@ -48,17 +48,29 @@
 <li>Bellek değeri (M+ / M−) ve ayarlarınız (tema, dil): Android DataStore ile.</li>
 <li>Yazmakta olduğunuz ifade: uygulama arka plandayken kaybolmasın diye Android tarafından tutulur.</li>
 <li>Çeviricinin son seçimleri (tür, birimler, işaretlediğiniz ya da son kullandığınız para birimleri) ve son indirilen kurlar.</li>
+<li>Finans araçlarının son KDV ve bahşiş oranları ile kredi oranının yıllık mı aylık mı girildiği.</li>
 </ul>
 <p>Bunların hiçbiri bize gönderilmez. Google hesabınızın ayarlarında yedekleme açıksa bellek değeri ve ayarlar Android yedeğine girebilir; hesap geçmişi yedeğe girmez. Uygulamayı kaldırmak ya da verilerini temizlemek bunların tamamını siler. Geçmiş kayıtlarını uygulama içinden tek tek ya da hepsini birden de silebilirsiniz.</p>
 <p>Yardım ve Hakkında ekranında "Tanı kaydını paylaş"a dokunursanız uygulama teknik olaylardan (açılış, bellek uyarıları, çökmeler; yazdıklarınız asla) oluşan düz bir metin dosyası hazırlar ve yalnızca sizin seçtiğiniz uygulamaya verir. Siz bunu yapmadıkça hiçbir şey gönderilmez.</p>
 <h2>3. Döviz kurları ve izinler</h2>
 <p>Uygulama bir döviz kuru tablosuyla gelir ve tablonun tarihini gösterir. Güncel tabloyu Avrupa Merkez Bankası'ndan yalnızca siz "Kurları yenile"ye dokunduğunuzda indirir. İstek sizinle ilgili hiçbir bilgi içermez: hesap, kimlik, çerez ya da yazdığınız bir şey yoktur. Her web sitesinde olduğu gibi, ECB sunucusu yanıt verirken cihazınızın IP adresini görür; bunu ECB'nin kendi gizlilik bildirimi düzenler (www.ecb.europa.eu). Uygulama kurları hiçbir zaman kendiliğinden indirmez.</p>
-<p>Bunun için 0.3.x sürümü internet erişimi (INTERNET) izni ister. Ağ durumu, reklam kimliği ya da reklam hizmetleri izni yoktur. İki izin daha, uygulamanın içindeki bir Android arka plan görevi kitaplığından gelir: "cihazın uyku moduna geçmesini önleme" (WAKE_LOCK) ve "ön plan hizmeti çalıştırma" (FOREGROUND_SERVICE). Bunlar hiçbir veriye erişim sağlamaz ve uygulama bunları kullanmaz. Reklam gösterecek sonraki bir sürüm reklamları ve reklamın gerektirdiği ağ durumu ve reklam kimliği izinlerini ancak bu politikanın güncellenmesiyle birlikte ekler.</p>
-<h2>4. Çocuklar</h2>
+<p>0.5.x sürümünün izinleri: kurlar ve reklam için internet erişimi (INTERNET); reklam için "ağ bağlantılarını görüntüleme" (ACCESS_NETWORK_STATE) ve reklam kimliği (AD_ID) (bölüm 4). Reklam hizmetleri (Privacy Sandbox) izni yoktur. İki izin daha, uygulamanın içindeki bir Android arka plan görevi kitaplığından gelir: "cihazın uyku moduna geçmesini önleme" (WAKE_LOCK) ve "ön plan hizmeti çalıştırma" (FOREGROUND_SERVICE). Bunlar hiçbir veriye erişim sağlamaz ve uygulama bunları kullanmaz.</p>
+<h2>4. Google AdMob (banner reklam)</h2>
+<p>Banner yalnızca Finans ve Dönüştürücü sekmelerinin altında gösterilir. Bunun için Google AdMob şunları toplar:</p>
+<table>
+<tr><th>Veri</th><th>Amaç</th></tr>
+<tr><td>Reklam kimliği</td><td>Reklam sunma, gösterim sıklığını sınırlama, ölçüm ve (gereken yerde izninizle) kişiselleştirilmiş reklam</td></tr>
+<tr><td>IP adresi ve ondan çıkarılan yaklaşık konum</td><td>Reklam sunma, sahtekârlığı önleme, bölgesel kurallar</td></tr>
+<tr><td>Reklam etkileşimi (gösterim, tıklama)</td><td>Reklam ölçümü ve sahtekârlığı önleme</td></tr>
+<tr><td>Temel cihaz bilgisi (model, işletim sistemi sürümü, dil)</td><td>Cihazınıza uyan reklam gösterme</td></tr>
+</table>
+<p>Uygulamada yazdığınız, hesapladığınız ya da sakladığınız hiçbir şey AdMob'a verilmez. Bu verilerin çoğunda Google bağımsız veri sorumlusudur; Google'ın "Google, hizmetlerimizi kullanan site ve uygulamalardaki bilgileri nasıl kullanır" sayfasına ve Google Gizlilik Politikası'na bakın.</p>
+<p><strong>İzin ve seçenekler.</strong> AEA, Birleşik Krallık ve İsviçre'de ilk açılıştaki kısa tanıtımdan sonra Google'ın Kullanıcı Mesajlaşma Platformu (UMP) formu izninizi sorar. İzninizi uygulamada (Yardım ve hakkında → Gizlilik seçenekleri) değiştirebilir, reklam kimliğinizi Android Ayarlar → Gizlilik → Reklamlar'dan sıfırlayabilir ya da silebilirsiniz.</p>
+<h2>5. Çocuklar</h2>
 <p>Uygulama 13 yaş altındaki çocuklara yönelik değildir ve bilerek onların verisini toplamaz.</p>
-<h2>5. Haklarınız ve iletişim</h2>
+<h2>6. Haklarınız ve iletişim</h2>
 <p>Hakkınızda kişisel veri tutmadığımız için bizim tarafımızda erişilecek ya da silinecek bir şey yoktur. Sorularınız için: <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a>.</p>
-<h2>6. Değişiklikler</h2>
+<h2>7. Değişiklikler</h2>
 <p>Değişiklikleri burada yayımlar, yürürlük tarihini güncelleriz.</p>
 <footer>Diğer diller için İngilizce sürüm geçerlidir. Py Apps Studio · <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a> · <a href="../">Ana sayfa</a></footer>
 </main>
