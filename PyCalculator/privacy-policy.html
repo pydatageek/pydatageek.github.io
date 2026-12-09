@@ -33,7 +33,7 @@
 <main>
 <nav class="langs" aria-label="Language"><a href="privacy-policy.html" lang="en" hreflang="en" aria-current="page">English</a><a href="privacy-policy.tr.html" lang="tr" hreflang="tr">Türkçe</a></nav>
 <h1>Privacy Policy — PyCalculator</h1>
-<p><strong>Effective date:</strong> 2026-12-08<br><strong>App:</strong> PyCalculator, package <code>com.pydata.pycalculator</code><br><strong>Developer:</strong> Py Apps Studio ("we", "us")<br><strong>Contact:</strong> <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a></p>
+<p><strong>Effective date:</strong> 2026-12-09<br><strong>App:</strong> PyCalculator, package <code>com.pydata.pycalculator</code><br><strong>Developer:</strong> Py Apps Studio ("we", "us")<br><strong>Contact:</strong> <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a></p>
 <p>This policy explains what information the app handles, why, and the choices you have. It describes the app as it is now (version 0.5.x). When a later version adds something new that uses the internet, this policy is updated before that version is released.</p>
 <h2>1. Summary</h2>
 <ul>
@@ -49,14 +49,15 @@
 <li>The expression you are typing, kept by Android while the app is in the background so it is not lost.</li>
 <li>The converter's last choices (kind, units, currencies you marked or used recently) and the last downloaded exchange rates.</li>
 <li>The finance tools' last VAT and tip rates and how a loan rate is quoted.</li>
+<li>If you watched an optional ad to turn banners off, the time that period ends (kept with Android DataStore).</li>
 </ul>
 <p>None of this is sent to us. The memory value and settings may be included in your Android backup if backup is turned on in your Google account settings; the calculation history is not included in backups. Uninstalling the app or clearing its storage deletes all of it. You can also delete history entries one by one or all at once inside the app.</p>
 <p>If you tap "Share diagnostic log" in Help and about, the app creates a plain text file of technical events (app start, memory warnings, crashes; never what you typed) and hands it only to the app you choose. Nothing is sent unless you do this.</p>
 <h2>3. Exchange rates and permissions</h2>
 <p>The app ships with a table of exchange rates and shows its date. Only when you tap "Refresh rates" does it download the current table from the European Central Bank. The request contains no information about you: no account, no identifier, no cookie, nothing you typed. As with any website, the ECB's server sees your device's IP address when it answers; the ECB's own privacy statement covers that (www.ecb.europa.eu). The app never downloads rates on its own.</p>
 <p>Permissions of version 0.5.x: internet access (INTERNET) for the rates and the ads; "view network connections" (ACCESS_NETWORK_STATE) and the advertising ID (AD_ID) for the ads (section 4). The app has no ad-services (Privacy Sandbox) permission. Two more permissions come from an Android background-task library included with the app: "prevent the device from sleeping" (WAKE_LOCK) and "run a foreground service" (FOREGROUND_SERVICE). Neither gives access to any data, and the app does not use them.</p>
-<h2>4. Google AdMob (banner ads)</h2>
-<p>A banner is shown at the bottom of the Finance and Converter tabs only. To show it, Google AdMob collects:</p>
+<h2>4. Google AdMob (banner ads and an optional rewarded ad)</h2>
+<p>A banner is shown at the bottom of the Finance and Converter tabs only. Instead of it you may be offered, and in Settings you can choose, to watch one short ad (a "rewarded" ad) to turn the banners off for 24 hours; it is optional, and every feature works without it. To show these ads, Google AdMob collects:</p>
 <table>
 <tr><th>Data</th><th>Purpose</th></tr>
 <tr><td>Advertising ID</td><td>Ad delivery, frequency capping, measurement, and (with consent where required) personalised ads</td></tr>
@@ -65,7 +66,7 @@
 <tr><td>Basic device information (model, OS version, language)</td><td>Showing ads that fit your device</td></tr>
 </table>
 <p>Nothing you type, calculate or store in the app is given to AdMob. Google acts as an independent controller for much of this data; see Google's "How Google uses information from sites or apps that use our services" and the Google Privacy Policy.</p>
-<p><strong>Consent and choices.</strong> In the EEA, the UK and Switzerland a Google User Messaging Platform (UMP) form asks for your consent after the short introduction at first start. You can change it in the app (Help and about → Privacy options) and reset or delete your Advertising ID in Android Settings → Privacy → Ads.</p>
+<p><strong>Consent and choices.</strong> In the EEA, the UK and Switzerland a Google User Messaging Platform (UMP) form asks for your consent after the short introduction at first start. You can change it in the app (Help and about → Privacy options) and reset or delete your Advertising ID in Android Settings → Privacy → Ads. A rewarded ad is shown only after you confirm, and only when your consent allows ads.</p>
 <h2>5. Children</h2>
 <p>The app is not directed at children under 13 and does not knowingly collect their data.</p>
 <h2>6. Your rights and contact</h2>
