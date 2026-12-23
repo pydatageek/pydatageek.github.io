@@ -9,8 +9,8 @@
 <link rel="alternate" hreflang="tr" href="https://pydatageek.github.io/PyRamadan/privacy-policy.tr.html">
 <link rel="alternate" hreflang="x-default" href="https://pydatageek.github.io/PyRamadan/privacy-policy.html">
 <style>
-  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#5f6368; --line:#dadce0; --accent:#26408B; }
-  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --bg:#16171a; --muted:#9aa0a6; --line:#3c4043; --accent:#F5B841; } }
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#5f6368; --line:#dadce0; --accent:#1B6B3A; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --bg:#16171a; --muted:#9aa0a6; --line:#3c4043; --accent:#86D9A0; } }
   body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   main { max-width:760px; margin:0 auto; padding:2rem 1.25rem 4rem; }
   h1 { font-size:1.7rem; line-height:1.25; margin:0 0 .5rem; }
@@ -27,22 +27,26 @@
 <main>
 <nav class="langs" aria-label="Dil"><a href="privacy-policy.html" lang="en" hreflang="en">English</a><a href="privacy-policy.tr.html" lang="tr" hreflang="tr" aria-current="page">Türkçe</a></nav>
 <h1>PyRamadan gizlilik politikası</h1>
-<p class="meta">Son güncelleme: 2026-12-21 · Uygulama: PyRamadan, paket <code>com.pydata.pyramadan</code> · Geliştirici: Py Apps Studio · İletişim: pydatageekdev@gmail.com</p>
-<p><strong>Kısaca:</strong> PyRamadan hiçbir kişisel veriyi toplamaz, hiçbir yere göndermez. Uygulamanın internet izni yoktur; reklam, analiz, çökme raporu ve hesap yoktur.</p>
+<p class="meta">Son güncelleme: 2026-12-24 · Uygulama: PyRamadan, paket <code>com.pydata.pyramadan</code> · Geliştirici: Py Apps Studio · İletişim: pydatageekdev@gmail.com</p>
+<p><strong>Kısaca:</strong> PyRamadan hiçbir kişisel veriyi toplamaz, hiçbir yere göndermez. Uygulamanın internet izni yoktur; reklam, analiz, çökme raporu ve hesap yoktur. Telefondan yalnız sizin paylaştıklarınız çıkar.</p>
 <h2>Telefonunuzda kalanlar</h2>
 <ul>
-  <li><strong>Konum:</strong> yalnız "Konumumu kullan"a dokunursanız telefonun kaba konumu bir kez okunur ve en yakın yer adını bulmak için cihazda kullanılır. Koordinat saklanmaz: Türkiye'de yalnız seçilen yerin adı ve Diyanet koordinatı, yurt dışında seçilen nokta cihazda saklanır. Hiçbir yere gönderilmez.</li>
-  <li><strong>Takip kayıtları</strong> (oruç, kaza, teravih, hatim; tutulamama sebebi dahil): yalnız bu cihazda saklanır. Android'in kendi yedeklemesi açıksa Google hesabınızdaki uygulama yedeğine dahil olabilir.</li>
-  <li><strong>Bildirimler ve alarmlar:</strong> cihazda zamanlanır; güvenilirlik ekranı için son 30 hatırlatmanın zamanı cihazda tutulur.</li>
-  <li><strong>İmsakiye PDF'i:</strong> yalnız "PDF paylaş"a dokunursanız oluşturulur ve yalnız seçtiğiniz yere gönderilir.</li>
-  <li><strong>Tanılama kaydı:</strong> uygulamanın ne zaman açılıp kapandığını tutan küçük bir cihaz içi kayıt (yer ve kayıt bilgisi içermez); sessiz kapanmaları anlamak içindir. Telefondan yalnız "Tanılama kaydını paylaş"a dokunup bir yer seçerseniz çıkar.</li>
+  <li><strong>Vakitler:</strong> Diyanet İşleri Başkanlığı'nın yayımladığı tablolar uygulamanın içindedir; vakitler için internete bağlanılmaz.</li>
+  <li><strong>Konum:</strong> yalnız "Konumumu kullan"a dokunursanız telefonun yaklaşık (kaba) konumu bir kez okunur ve ilçeyi bulmak için cihazda kullanılır; ilçe size onaylatılır. Telefon o an yeni bir konum veremezse en çok 30 dakika önceki son bilinen konumu kullanılır ve bu size açıkça yazılır. Telefonun koordinatları saklanmaz. Hiçbir yere gönderilmez.</li>
+  <li><strong>Ayarlar ve seçilen ilçe</strong> (ilçenin adı ve Diyanet kaydı): telefonda kalır. Android'in kendi yedeklemesine (Google bulut yedeğine yalnız uçtan uca şifreliyse; Android 8'de bu şart uygulanamaz) ve yeni telefona cihazdan cihaza aktarıma dahil olabilir; bu veriler geliştiriciye ulaşmaz.</li>
+  <li><strong>İmsakiye PDF'i:</strong> yalnız paylaşmayı seçerseniz oluşturulur ve yalnız sizin seçtiğiniz yere gider.</li>
+  <li><strong>Tanılama kaydı:</strong> sessiz kapanmaları anlamak için telefonda tutulan küçük bir kayıt: uygulamanın açılıp kapandığı zamanlar, uygulama ve Android sürümü, telefonun markası ve modeli, yazı ve ekran boyutu, koyu temanın açık olup olmadığı, diller, bellek uyarıları ve hata türü. Yer, ilçe ya da kişisel bilgi içermez. Telefondan yalnız Yardım ve Hakkında'dan paylaşmayı seçip bir yer seçerseniz çıkar.</li>
 </ul>
 <h2>İzinler</h2>
-<p>Yaklaşık konum (yalnız siz isteyince), bildirimler, tam zamanlı alarmlar, yeniden başlatmadan sonra çalışma, titreşim. İnternet, kişiler ya da depolama izni yoktur.</p>
+<p><strong>Yaklaşık konum:</strong> yalnız "Konumumu kullan"a dokunduğunuzda.</p>
+<p><strong>Bildirimler, tam zamanlı alarmlar, yeniden başlatmadan sonra çalışma:</strong> sahur ve iftar hatırlatmalarının zamanında gelmesi ve telefon yeniden açıldığında yeniden kurulması için. Hatırlatmalar bildirimdir, cihazda zamanlanır; hiçbir veri gönderilmez.</p>
+<p>İnternet, kişiler, depolama ya da titreşim izni yoktur.</p>
 <h2>Çocuklar</h2>
 <p>Uygulama 13 yaş altındaki çocuklara yönelik değildir.</p>
+<h2>Diyanet</h2>
+<p>PyRamadan, Diyanet'in yayımladığı vakitleri gösterir; Diyanet İşleri Başkanlığı ile resmî bir bağı yoktur.</p>
 <p>Bu politika değişirse uygulamanın yeni sürümüyle birlikte güncellenir.</p>
-<footer>Py Apps Studio · <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a> · <a href="../">Ana sayfa</a></footer>
+<footer>Diğer diller için İngilizce sürüm geçerlidir. Py Apps Studio · <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a> · <a href="../">Ana sayfa</a></footer>
 </main>
 </body>
 </html>

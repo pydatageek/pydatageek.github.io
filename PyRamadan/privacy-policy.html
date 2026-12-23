@@ -9,8 +9,8 @@
 <link rel="alternate" hreflang="tr" href="https://pydatageek.github.io/PyRamadan/privacy-policy.tr.html">
 <link rel="alternate" hreflang="x-default" href="https://pydatageek.github.io/PyRamadan/privacy-policy.html">
 <style>
-  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#5f6368; --line:#dadce0; --accent:#26408B; }
-  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --bg:#16171a; --muted:#9aa0a6; --line:#3c4043; --accent:#F5B841; } }
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#5f6368; --line:#dadce0; --accent:#1B6B3A; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --bg:#16171a; --muted:#9aa0a6; --line:#3c4043; --accent:#86D9A0; } }
   body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   main { max-width:760px; margin:0 auto; padding:2rem 1.25rem 4rem; }
   h1 { font-size:1.7rem; line-height:1.25; margin:0 0 .5rem; }
@@ -27,20 +27,24 @@
 <main>
 <nav class="langs" aria-label="Language"><a href="privacy-policy.html" lang="en" hreflang="en" aria-current="page">English</a><a href="privacy-policy.tr.html" lang="tr" hreflang="tr">Türkçe</a></nav>
 <h1>PyRamadan privacy policy</h1>
-<p class="meta">Last updated: 2026-12-21 · App: PyRamadan, package <code>com.pydata.pyramadan</code> · Developer: Py Apps Studio · Contact: pydatageekdev@gmail.com</p>
-<p><strong>In short:</strong> PyRamadan collects no personal data and sends nothing anywhere. The app has no internet permission, no ads, no analytics, no crash reporting and no account.</p>
+<p class="meta">Last updated: 2026-12-24 · App: PyRamadan, package <code>com.pydata.pyramadan</code> · Developer: Py Apps Studio · Contact: pydatageekdev@gmail.com</p>
+<p><strong>In short:</strong> PyRamadan collects no personal data and sends nothing anywhere. The app has no internet permission, no ads, no analytics, no crash reporting and no account. Only what you share yourself leaves your phone.</p>
 <h2>What stays on your phone</h2>
 <ul>
-  <li><strong>Location:</strong> only if you tap "Use my location", the phone's approximate (coarse) location is read once and used on the device to find the nearest place name. Coordinates are not kept: in Türkiye only the chosen place's name and its Diyanet coordinates are stored; abroad the chosen point is stored on the device. Nothing is sent anywhere.</li>
-  <li><strong>Tracking records</strong> (fasts, make-up fasts, tarawih, khatm, including a reason for a missed fast): stored only on this device. If Android's own backup is on, they may be included in your Google account's app backup.</li>
-  <li><strong>Notifications and alarms:</strong> scheduled on the device; the times of the last 30 reminders are kept on the device for the reliability screen.</li>
-  <li><strong>Timetable PDF:</strong> created only when you tap "Share PDF", and sent only where you choose.</li>
-  <li><strong>Diagnostic log:</strong> a small on-device log of when the app starts and closes (no places, no records), to understand silent closes. It leaves the phone only if you tap "Share diagnostic log" and choose where to send it.</li>
+  <li><strong>Prayer times:</strong> the tables published by Turkey's Presidency of Religious Affairs (Diyanet) are inside the app; no internet connection is made for the times.</li>
+  <li><strong>Location:</strong> only if you tap "Use my location", the phone's approximate (coarse) location is read once and used on the device to find the district, which you are asked to confirm. If the phone cannot give a new position at that moment, its last known position from at most 30 minutes earlier is used, and the screen says so. The phone's coordinates are not kept. Nothing is sent anywhere.</li>
+  <li><strong>Settings and the chosen district</strong> (the district's name and its Diyanet record): stay on your phone. They may be included in Android's own backup (to the Google cloud backup only when it is end-to-end encrypted; Android 8 cannot apply this condition) and in a device-to-device transfer to a new phone; they never reach the developer.</li>
+  <li><strong>Timetable PDF:</strong> created only when you choose to share it, and sent only where you choose.</li>
+  <li><strong>Diagnostic log:</strong> a small log kept on the phone to understand silent closes: when the app starts and closes, the app and Android versions, the phone's brand and model, text and screen size, whether dark theme is on, the languages, memory warnings and the type of an error. It holds no place, district or personal data. It leaves the phone only if you choose to share it from Help and About and pick where to send it.</li>
 </ul>
 <h2>Permissions</h2>
-<p>Approximate location (only when you ask for it), notifications, exact alarms, starting after reboot, vibration. No internet, contacts or storage permission.</p>
+<p><strong>Approximate location:</strong> only when you tap "Use my location".</p>
+<p><strong>Notifications, exact alarms, starting after reboot:</strong> so that the sahur and iftar reminders arrive on time and are set again after the phone restarts. The reminders are notifications, scheduled on the device; no data is sent.</p>
+<p>No internet, contacts, storage or vibration permission.</p>
 <h2>Children</h2>
 <p>The app is not directed at children under 13.</p>
+<h2>Diyanet</h2>
+<p>PyRamadan shows the times Diyanet publishes; it has no official link with Turkey's Presidency of Religious Affairs (Diyanet).</p>
 <p>If this policy changes, it is updated with the new version of the app.</p>
 <footer>Other languages fall back to English. Py Apps Studio · <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a> · <a href="../">Home</a></footer>
 </main>
