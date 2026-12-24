@@ -54,7 +54,7 @@
 <nav class="langs" aria-label="Language"><a href="privacy-policy.html" lang="en" hreflang="en">English</a><a href="privacy-policy.tr.html" lang="tr" hreflang="tr">Türkçe</a><a href="privacy-policy.az.html" lang="az" hreflang="az">Azərbaycanca</a><a href="privacy-policy.kk.html" lang="kk" hreflang="kk">Қазақша</a><a href="privacy-policy.uz.html" lang="uz" hreflang="uz">Oʻzbekcha</a><a href="privacy-policy.tk.html" lang="tk" hreflang="tk">Türkmençe</a><a href="privacy-policy.ky.html" lang="ky" hreflang="ky">Кыргызча</a><a href="privacy-policy.tt.html" lang="tt" hreflang="tt">Татарча</a><a href="privacy-policy.es.html" lang="es" hreflang="es">Español</a><a href="privacy-policy.pt.html" lang="pt" hreflang="pt">Português</a><a href="privacy-policy.fr.html" lang="fr" hreflang="fr">Français</a><a href="privacy-policy.de.html" lang="de" hreflang="de">Deutsch</a><a href="privacy-policy.it.html" lang="it" hreflang="it">Italiano</a><a href="privacy-policy.pl.html" lang="pl" hreflang="pl">Polski</a><a href="privacy-policy.ru.html" lang="ru" hreflang="ru">Русский</a><a href="privacy-policy.ar.html" lang="ar" hreflang="ar">العربية</a><a href="privacy-policy.ur.html" lang="ur" hreflang="ur">اردو</a><a href="privacy-policy.hi.html" lang="hi" hreflang="hi">हिन्दी</a><a href="privacy-policy.bn.html" lang="bn" hreflang="bn">বাংলা</a><a href="privacy-policy.zh.html" lang="zh" hreflang="zh">中文</a><a href="privacy-policy.ja.html" lang="ja" hreflang="ja">日本語</a><a href="privacy-policy.ko.html" lang="ko" hreflang="ko">한국어</a><a href="privacy-policy.vi.html" lang="vi" hreflang="vi">Tiếng Việt</a><a href="privacy-policy.id.html" lang="id" hreflang="id">Bahasa Indonesia</a></nav>
 <h1>Kebijakan Privasi — Senter Morse SOS (Morse SOS Flashlight, PyFlash)</h1>
 <p class="meta">
-  <strong>Tanggal berlaku:</strong> 2026-10-25<br>
+  <strong>Tanggal berlaku:</strong> 2026-12-24<br>
   <strong>Aplikasi:</strong> Senter Morse SOS (Morse SOS Flashlight, "PyFlash"), paket <code>com.pydata.flashlysosflashlight</code><br>
   <strong>Pengembang:</strong> Py Apps Studio ("kami")<br>
   <strong>Kontak:</strong> <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a>
@@ -66,14 +66,14 @@
 <ul>
   <li>Aplikasi ini tidak menggunakan akun dan tidak meminta nama, email, kontak, foto, atau lokasi akurat Anda.</li>
   <li>Setelan Anda tetap tersimpan di perangkat Anda.</li>
-  <li>Dua layanan Google yang tertanam di aplikasi mengumpulkan sejumlah data: <strong>Google AdMob</strong> (untuk menampilkan iklan banner) dan <strong>Firebase Crashlytics</strong> (untuk melaporkan crash).</li>
+  <li>Dua layanan Google yang tertanam di aplikasi mengumpulkan sejumlah data: <strong>Google AdMob</strong> (untuk menampilkan iklan banner dan satu iklan reward opsional) dan <strong>Firebase Crashlytics</strong> (untuk melaporkan crash dan error; dapat dimatikan di Setelan).</li>
   <li>Di Wilayah Ekonomi Eropa (EEA), Inggris, dan Swiss, Anda akan dimintai persetujuan sebelum iklan yang dipersonalisasi ditampilkan. Anda dapat mengubah pilihan Anda kapan saja.</li>
 </ul>
 
 <h2 id="third-party">2. Data yang dikumpulkan oleh layanan pihak ketiga</h2>
 <p>Aplikasi ini sendiri tidak mengirim data apa pun ke server yang kami operasikan. Layanan Google berikut, yang disertakan dalam aplikasi, mengumpulkan data secara langsung:</p>
 
-<h3>Google AdMob (iklan banner)</h3>
+<h3>Google AdMob (iklan banner dan iklan reward opsional)</h3>
 <table>
   <tr><th>Data</th><th>Tujuan</th></tr>
   <tr><td>ID iklan</td><td>Penayangan iklan, pembatasan frekuensi, pengukuran, dan (hanya dengan persetujuan jika diwajibkan) iklan yang dipersonalisasi</td></tr>
@@ -81,17 +81,20 @@
   <tr><td>Data interaksi dengan iklan (tayangan, klik)</td><td>Pengukuran iklan dan pencegahan penipuan</td></tr>
   <tr><td>Informasi dasar perangkat (model, versi OS, bahasa)</td><td>Menampilkan iklan yang sesuai dengan perangkat Anda</td></tr>
 </table>
+<p><strong>Iklan reward opsional.</strong> Aplikasi juga menawarkan “Iklan banner mati selama 24 jam”. Penawaran ini ada di layar Bantuan dan Setelan; di layar utama, penawaran ini menggantikan banner pada setiap kunjungan kedua dan tidak pernah ditampilkan saat lampu menyala. Selama penawaran tampil, aplikasi dapat memuat satu iklan reward dari AdMob lebih dulu. Iklan hanya ditampilkan setelah Anda mengetuk <strong>Tonton iklan</strong> dan mengonfirmasi di dialog yang juga memberi pilihan setara <strong>Tidak, terima kasih</strong>. Iklan banner baru dimatikan selama 24 jam setelah AdMob melaporkan bahwa iklan sudah ditonton; selama waktu itu tidak ada iklan yang dimuat. Waktu berakhirnya hanya disimpan di perangkat Anda. Semua fitur tetap berfungsi tanpa menonton iklan.</p>
 <p>Iklan membantu aplikasi ini tetap gratis. Google bertindak sebagai pengendali data independen atas sebagian besar data ini. Lihat <a href="https://policies.google.com/technologies/partner-sites">cara Google menggunakan informasi dari aplikasi yang menggunakan layanannya</a> dan <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</p>
 
-<h3>Firebase Crashlytics (laporan crash, hanya pada versi rilis)</h3>
+<h3>Firebase Crashlytics (laporan crash dan error, hanya pada versi rilis)</h3>
 <table>
   <tr><th>Data</th><th>Tujuan</th></tr>
   <tr><td>Stack trace crash</td><td>Menemukan dan memperbaiki bug</td></tr>
-  <tr><td>Model perangkat, versi OS, versi aplikasi</td><td>Mereproduksi masalah</td></tr>
-  <tr><td>UUID instalasi Crashlytics</td><td>Menghitung jumlah instalasi yang terdampak suatu crash (tidak dikaitkan dengan identitas Anda)</td></tr>
+  <tr><td>Error yang ditangkap aplikasi tanpa crash (error non-fatal), beserta baris log teknis singkat yang ditulis aplikasi</td><td>Melihat penyebab suatu masalah</td></tr>
+  <tr><td>Model dan produsen perangkat, versi OS, versi aplikasi</td><td>Mereproduksi masalah</td></tr>
+  <tr><td>UUID instalasi Crashlytics dan ID instalasi Firebase</td><td>Menghitung jumlah instalasi yang terdampak suatu masalah (tidak dikaitkan dengan identitas Anda)</td></tr>
+  <tr><td>Catatan awal sesi (ID sesi acak, waktu)</td><td>Menghitung berapa banyak sesi yang berjalan tanpa crash</td></tr>
   <tr><td>Stempel waktu</td><td>Mengurutkan peristiwa di sekitar terjadinya crash</td></tr>
 </table>
-<p>Laporan crash hanya dikirim saat aplikasi mengalami crash. Laporan tersebut tidak berisi setelan Anda, teks Morse Anda, atau apa pun yang Anda ketik. Lihat <a href="https://firebase.google.com/support/privacy">informasi privasi Firebase</a>.</p>
+<p>Pengiriman laporan crash aktif secara default dan bersifat opsional: Anda dapat mematikannya kapan saja di <strong>Setelan → Kirim laporan kerusakan</strong>, dan pengiriman langsung berhenti. Tidak ada data yang dikumpulkan sebelum aplikasi membaca pilihan Anda saat dimulai. Selama aktif, Crashlytics mengirim laporan saat aplikasi crash, laporan saat aplikasi menangkap error dan tetap berjalan, serta catatan singkat setiap kali sesi dimulai. Aplikasi tidak memasukkan setelan Anda, teks Morse Anda, atau apa pun yang Anda ketik ke dalam laporan ini. Lihat <a href="https://firebase.google.com/support/privacy">informasi privasi Firebase</a>.</p>
 <p>Aplikasi ini <strong>tidak</strong> menggunakan Firebase Analytics atau layanan analisis penggunaan lainnya.</p>
 
 <h2 id="consent">3. Persetujuan dan pilihan iklan</h2>
@@ -102,9 +105,9 @@
 </ul>
 
 <h2 id="local">4. Data yang hanya disimpan di perangkat Anda</h2>
-<p>Aplikasi menyimpan preferensi Anda di perangkat menggunakan Android DataStore: level kecerahan senter, warna dan kecerahan lampu layar, sumber cahaya SOS, teks Morse kustom Anda, kecepatan strobo, timer mati otomatis, dan setelan guncang untuk menyalakan/mematikan senter.</p>
+<p>Aplikasi menyimpan preferensi Anda di perangkat menggunakan Android DataStore: level kecerahan senter, warna dan kecerahan lampu layar, sumber cahaya SOS, teks Morse kustom Anda, kecepatan strobo, timer mati otomatis, setelan guncang untuk menyalakan/mematikan senter, dan waktu berakhirnya 24 jam bebas iklan.</p>
 <p>Data ini tidak pernah dikirim kepada kami. Jika pencadangan Android aktif, preferensi ini mungkin disertakan dalam cadangan Google perangkat Anda (Android Auto Backup), yang dikelola oleh Google sesuai dengan setelan Akun Google Anda. Mencopot pemasangan aplikasi atau menghapus penyimpanannya akan menghapus data ini.</p>
-<p>Fitur opsional <strong>guncang untuk menyalakan/mematikan</strong> membaca akselerometer perangkat hanya saat aplikasi sedang digunakan. Data sensor diproses secara lokal dan tidak pernah keluar dari perangkat Anda.</p>
+<p>Fitur opsional <strong>Guncang untuk menyalakan/mematikan senter</strong> membaca akselerometer perangkat hanya saat aplikasi sedang digunakan. Data sensor diproses secara lokal dan tidak pernah keluar dari perangkat Anda.</p>
 
 <h2 id="permissions">5. Izin</h2>
 <table>
@@ -148,7 +151,7 @@
 <h2 id="contact">12. Kontak</h2>
 <p>Py Apps Studio — <a href="mailto:pydatageekdev@gmail.com">pydatageekdev@gmail.com</a></p>
 
-<footer><a href="index.html">Senter Morse SOS</a> · Berlaku sejak 2026-10-25</footer>
+<footer><a href="index.html">Senter Morse SOS</a> · Berlaku sejak 2026-12-24</footer>
 </main>
 </body>
 </html>
